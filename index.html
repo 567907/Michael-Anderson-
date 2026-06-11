@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Michael Anderson — UT Austin</title>
+    <meta name="description" content="Dr. Michael R. Anderson — Professor of Instruction and Director, International Relations and Global Studies, University of Texas at Austin">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Book Flip Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="book">
+                <div class="book-cover"></div>
+                <div class="book-page page1"></div>
+                <div class="book-page page2"></div>
+                <div class="book-page page3"></div>
+                <div class="book-spine"></div>
+            </div>
+            <p class="loader-text">Dr. Michael Anderson</p>
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">Dr. Michael R. Anderson</div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#cv">CV</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="dark-toggle" id="darkToggle" onclick="toggleDarkMode()" title="Toggle dark mode">🌙</button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <canvas id="particles"></canvas>
+        <div class="hero-inner">
+            <div class="hero-image animate-left">
+                <img src="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/michael_anderson.jpg" alt="Dr. Michael R. Anderson">
+            </div>
+            <div class="hero-text animate-right">
+                <p class="hero-tag">The University of Texas at Austin</p>
+                <h1>Dr. Michael R.<br>Anderson</h1>
+                <p class="hero-title">Professor of Instruction & Director, International Relations and Global Studies</p>
+                <p class="hero-institution">Department of Government — College of Liberal Arts</p>
+                <p class="hero-bio">Researching the history of international relations, citizen diplomacy, and Asia-Pacific regionalism in the 20th century.</p>
+                <div class="hero-social">
+                    <a href="mailto:mra@austin.utexas.edu" title="Email">✉</a>
+                    <a href="https://liberalarts.utexas.edu/government/faculty/mra5a" target="_blank" title="UT Profile">UT</a>
+                    <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" title="CV">CV</a>
+                    <a href="https://news.utexas.edu/2018/03/27/citizen-diplomats-can-help-shape-how-world-" target="_blank" title="Op-Ed">Op-Ed</a>
+                </div>
+                <div class="hero-actions">
+                    <a href="#publications" class="btn-outline">View Publications</a>
+                    <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" class="btn-outline">Download CV</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="page-reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Biography</h2>
+            <div class="about-grid">
+                <div class="about-body">
+                    <p>Dr. Michael Anderson is a professor of instruction and the director of the International Relations and Global Studies (IRG) undergraduate program in the College of Liberal Arts at The University of Texas at Austin.</p>
+                    <p>A historian by training, Dr. Anderson's research interests focus on trans-Pacific intellectual networks and citizen diplomacy in the 20th century. He is the co-author of <em>Political and Economic Foundations in Global Studies</em> (Routledge, 2019) and he served as associate editor of the Oxford Research Encyclopedia of the History of American Foreign Policy.</p>
+                    <p>Since 2013, Anderson has been the faculty director of the Global Challenges in France study abroad program. He is the recipient of teaching awards including the Leslie Waggener Centennial Teaching Fellowship, awarded by the College of Liberal Arts in recognition of his contribution to undergraduate honors projects.</p>
+                    <p>He is a recipient of the Leslie Waggener Centennial Teaching Fellowship and the Texas Exes Teaching Award, among other honours.</p>
+                    <div class="about-buttons">
+                        <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" class="btn-outline">Download CV</a>
+                        <a href="https://news.utexas.edu/2018/03/27/citizen-diplomats-can-help-shape-how-world-" target="_blank" class="btn-outline">2018 Op-Ed</a>
+                        <a href="#" class="btn-outline">2015 Article</a>
+                    </div>
+                </div>
+                <div class="about-interests">
+                    <h3>Research Interests</h3>
+                    <ul>
+                        <li><span>01</span>History of International Relations</li>
+                        <li><span>02</span>Citizen Diplomacy</li>
+                        <li><span>03</span>Asia-Pacific Regionalism</li>
+                        <li><span>04</span>Trans-Pacific Intellectual Networks</li>
+                        <li><span>05</span>Global Studies</li>
+                        <li><span>06</span>American Foreign Policy</li>
+                        <li><span>07</span>20th Century History</li>
+                    </ul>
+                    <div class="office-info">
+                        <h3>Office Information</h3>
+                        <div class="office-row">
+                            <span>📍</span>
+                            <p>MEZ 3.208 — Mezes Hall<br>The University of Texas at Austin</p>
+                        </div>
+                        <div class="office-row">
+                            <span>🕒</span>
+                            <p>Tuesday 10:30am–12:00pm (virtual)<br>Wednesday 12:30–2:00pm (in office)</p>
+                        </div>
+                        <div class="office-row">
+                            <span>✉</span>
+                            <p>mra@austin.utexas.edu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="page-reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Recent publications</h2>
+
+            <!-- Publication 1 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">POLITICAL AND ECONOMIC FOUNDATIONS IN GLOBAL STUDIES</h3>
+                    <p class="pub-meta">2019 — Routledge (Co-authored)</p>
+                    <p class="pub-desc">Co-authored textbook providing students with the foundational concepts of political science and economics as they apply to global studies. A key resource for undergraduate students in international relations and global studies programs across North America.</p>
+                    <ul class="pub-links-list">
+                        <li>Published by <a href="https://www.routledge.com/" target="_blank">Routledge</a></li>
+                        <li>Available on <a href="#" target="_blank">Amazon</a></li>
+                        <li>Used in IRG undergraduate program at <a href="https://liberalarts.utexas.edu/irg/" target="_blank">UT Austin</a></li>
+                    </ul>
+                </div>
+                <div class="pub-image">
+                    <img src="https://images.routledge.com/common/jackets/crclarge/978076564/9780765644237.jpg" alt="Political and Economic Foundations in Global Studies">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <!-- Publication 2 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">OXFORD RESEARCH ENCYCLOPEDIA OF THE HISTORY OF AMERICAN FOREIGN POLICY</h3>
+                    <p class="pub-meta">Associate Editor — Oxford University Press</p>
+                    <p class="pub-desc">Served as associate editor of this landmark reference work published by Oxford University Press. The encyclopedia covers the full sweep of American foreign policy history, bringing together leading scholars from across the discipline.</p>
+                    <a href="https://oxfordre.com/americanhistory/" target="_blank" class="pub-link">View Encyclopedia <strong>here</strong></a>
+                </div>
+                <div class="pub-image">
+                    <img src="https://oup.silverchair-cdn.com/oup/backfile/content_public/books/61644/book/2/m_9780197851210.jpeg?Expires=1784199783&Signature=4Tk5PN4Iv~RVsOEKtpxVrpJ4-Acm4rzCiv6BYm8~OQq5IakeO746XFgWl1gyeCDbkRB-CGaHYCIxnrpwlQ7NJ60WAbCcHHC9y6X-DColg1zXwh4rrhWSR6FXm3m-sJjcCbbylPCVNc6pij4ClmnAYSMZUDMBojgp9ZZlz0XGWADRtVeCqAWprhSA2TxYuVabHQQdaYpN-fnTrGHOJ72Ctji9z1ZYiGXfMKsDgmp3G4HDv3N09ygTaRNZe79RwTAOXsUlNUx9veFewtSdqrs7QqQlOrLpmOloPnyZ8I7Bfw7iuaKQsphyMEpJcp62-ljyBQ7Lyx2-By6pAfed1Qwldg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Oxford Research Encyclopedia">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <!-- Publication 3 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">CITIZEN DIPLOMATS CAN HELP SHAPE HOW WORLD PERCEIVES AMERICA</h3>
+                    <p class="pub-meta">2018 — San Antonio Express News (Op-Ed)</p>
+                    <p class="pub-desc">Op-ed arguing that ordinary American citizens, through travel, exchange programs and personal connections abroad, play a vital role in shaping international perceptions of the United States — and that this form of diplomacy deserves greater recognition and support.</p>
+                    <a href="https://news.utexas.edu/2018/03/27/citizen-diplomats-can-help-shape-how-world-" target="_blank" class="pub-link">Read the article <strong>here</strong></a>
+                </div>
+                <div class="pub-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=280&fit=crop" alt="Citizen Diplomacy Op-Ed">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <!-- Publication 4 -->
+            <div class="pub-item">
+                <div class="pub-body">
+                    <h3 class="pub-title">THE SPIRIT OF BANDUNG AT SIXTY</h3>
+                    <p class="pub-meta">2015 — Article</p>
+                    <p class="pub-desc">An article marking the 60th anniversary of the 1955 Bandung Conference — a landmark gathering of Asian and African nations that shaped post-colonial international relations, the Non-Aligned Movement and the foundations of Asia-Pacific regionalism.</p>
+                    <a href="#" class="pub-link">Read the article <strong>here</strong></a>
+                </div>
+                <div class="pub-image">
+                    <img src="https://imperialglobalexeter.com/wp-content/uploads/2015/05/bandung-march.jpg?w=560&h=261" alt="Spirit of Bandung at Sixty">
+                </div>
+            </div>
+            <hr class="pub-divider">
+
+            <div class="view-all-wrap">
+                <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" class="btn-outline">View Full Publication List (CV)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="page-reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Curriculum Vitae</h2>
+            <div class="cv-grid">
+                <div class="cv-left">
+                    <p>Download Dr. Anderson's full curriculum vitae including research experience, publications, teaching positions, awards and academic service at the University of Texas at Austin.</p>
+                    <div class="cv-stats">
+                        <div class="cv-stat">
+                            <span class="stat-num" data-target="15">0</span>
+                            <span class="stat-label">Years at UT Austin</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num" data-target="1">0</span>
+                            <span class="stat-label">Book Published</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num" data-target="10">0</span>
+                            <span class="stat-label">Years Study Abroad</span>
+                        </div>
+                        <div class="cv-stat">
+                            <span class="stat-num" data-target="2">0</span>
+                            <span class="stat-label">Teaching Awards</span>
+                        </div>
+                    </div>
+                    <div class="cv-actions">
+                        <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" class="btn-outline">↓ Download CV (PDF)</a>
+                        <button class="btn-outline" onclick="window.print()">🖨 Print CV</button>
+                    </div>
+                </div>
+                <div class="cv-right">
+                    <div class="cv-block">
+                        <h4>Education</h4>
+                        <div class="cv-entry">
+                            <span class="cv-yr">PhD</span>
+                            <div>
+                                <strong>History</strong>
+                                <p>The University of Texas at Austin</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cv-block">
+                        <h4>Current Position</h4>
+                        <div class="cv-entry">
+                            <span class="cv-yr">2010–</span>
+                            <div>
+                                <strong>Professor of Instruction & Director, IRG</strong>
+                                <p>University of Texas at Austin — Dept. of Government</p>
+                            </div>
+                        </div>
+                        <div class="cv-entry">
+                            <span class="cv-yr">2013–</span>
+                            <div>
+                                <strong>Faculty Director — Global Challenges in France</strong>
+                                <p>Study Abroad Program, UT Austin</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cv-block">
+                        <h4>Awards & Honours</h4>
+                        <div class="cv-entry">
+                            <span class="cv-yr">2019</span>
+                            <div>
+                                <strong>Leslie Waggener Centennial Teaching Fellowship</strong>
+                                <p>College of Liberal Arts, UT Austin</p>
+                            </div>
+                        </div>
+                        <div class="cv-entry">
+                            <span class="cv-yr">2019</span>
+                            <div>
+                                <strong>Texas Exes Teaching Award</strong>
+                                <p>University of Texas at Austin</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Section -->
+    <section id="teaching" class="page-reveal">
+        <div class="section-inner">
+            <h2 class="section-heading">Teaching & Programs</h2>
+            <div class="teaching-grid">
+                <div class="teaching-card">
+                    <div class="teaching-icon">🌍</div>
+                    <h3>International Relations & Global Studies</h3>
+                    <p>Director of the IRG undergraduate program at the College of Liberal Arts, UT Austin. The program prepares students to understand international affairs, global challenges and cross-cultural communication.</p>
+                    <a href="https://liberalarts.utexas.edu/irg/" target="_blank" class="pub-link">Learn more <strong>here</strong></a>
+                </div>
+                <div class="teaching-card">
+                    <div class="teaching-icon">🇫🇷</div>
+                    <h3>Global Challenges in France</h3>
+                    <p>Faculty director since 2013 of this transformative study abroad program based in France, giving UT Austin students direct exposure to global challenges and international perspectives.</p>
+                    <a href="https://liberalarts.utexas.edu/irg/" target="_blank" class="pub-link">Program details <strong>here</strong></a>
+                </div>
+                <div class="teaching-card">
+                    <div class="teaching-icon">📚</div>
+                    <h3>Undergraduate Advising</h3>
+                    <p>Advisor of the IRG Council and the International Affairs Society student organizations. Mentor in the Dedman Distinguished Scholars Program since 2021. Ph.D. supervisor: Sean Patrick Killen (2020).</p>
+                    <a href="https://liberalarts.utexas.edu/government/" target="_blank" class="pub-link">Department page <strong>here</strong></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="page-reveal">
+        <div class="contact-inner">
+            <div class="contact-left">
+                <h2>Contact<br>Information</h2>
+                <div class="contact-dept">
+                    <p>Department of Government</p>
+                    <p>College of Liberal Arts</p>
+                    <p>The University of Texas at Austin</p>
+                </div>
+                <div class="contact-address">
+                    <p>Mezes Hall — Office MEZ 3.208</p>
+                    <p>Austin, Texas, USA</p>
+                </div>
+                <div class="contact-hours">
+                    <p>📅 Tue 10:30am–12:00pm (virtual)</p>
+                    <p>📅 Wed 12:30–2:00pm (in office)</p>
+                </div>
+                <div class="contact-social-icons">
+                    <a href="mailto:mra@austin.utexas.edu" title="Email">✉</a>
+                    <a href="https://liberalarts.utexas.edu/government/faculty/mra5a" target="_blank" title="UT Profile">UT</a>
+                    <a href="https://minio.la.utexas.edu/colaweb-prod/person_files/0/2139/AndersonM_CV.pdf" target="_blank" title="CV">CV</a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <div class="contact-details">
+                    <div class="contact-row">
+                        <span class="contact-icon">✉</span>
+                        <span>mra(at)austin(dot)utexas(dot)edu</span>
+                        <button class="copy-btn" onclick="copyEmail()">Copy</button>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">🏢</span>
+                        <span>MEZ 3.208 — Mezes Hall, UT Austin</span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="contact-icon">🌐</span>
+                        <span>liberalarts.utexas.edu/government/faculty/mra5a</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <input type="text" placeholder="Subject">
+                    <textarea placeholder="Your Message"></textarea>
+                    <button class="btn-brown">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-left">
+                <h3>Dr. Michael R. Anderson</h3>
+                <p>Professor of Instruction & Director, International Relations and Global Studies</p>
+                <p>The University of Texas at Austin — Department of Government</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#publications">Publications</a>
+                <a href="#cv">CV</a>
+                <a href="#teaching">Teaching</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dr. Michael R. Anderson — University of Texas at Austin. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Buttons -->
+    <button class="scroll-btn scroll-top" id="scrollTopBtn" onclick="scrollToTop()">↑</button>
+    <button class="scroll-btn scroll-bottom" id="scrollBottomBtn" onclick="scrollToBottom()">↓</button>
+
+    <script>
+    // ===== LOADER =====
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('load', function() {
+        setTimeout(function() {
+            var loader = document.getElementById('loader');
+            loader.style.opacity = '0';
+            loader.style.transition = 'opacity 0.8s ease';
+            setTimeout(function() {
+                loader.style.display = 'none';
+                document.body.style.overflow = '';
+                document.querySelector('.animate-left').classList.add('visible');
+                document.querySelector('.animate-right').classList.add('visible');
+            }, 800);
+        }, 2800);
+    });
+
+    // ===== PARTICLES =====
+    var canvas = document.getElementById('particles');
+    var ctx = canvas.getContext('2d');
+    var particles = [];
+
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    for (var i = 0; i < 55; i++) {
+        particles.push({
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+            size: Math.random() * 1.8 + 0.5,
+            opacity: Math.random() * 0.35 + 0.08
+        });
+    }
+
+    function drawParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(function(p, i) {
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+            if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255,255,255,' + p.opacity + ')';
+            ctx.fill();
+            particles.forEach(function(p2, j) {
+                if (i !== j) {
+                    var dx = p.x - p2.x;
+                    var dy = p.y - p2.y;
+                    var dist = Math.sqrt(dx*dx + dy*dy);
+                    if (dist < 110) {
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        ctx.strokeStyle = 'rgba(255,255,255,' + (0.07 * (1 - dist/110)) + ')';
+                        ctx.lineWidth = 0.5;
+                        ctx.stroke();
+                    }
+                }
+            });
+        });
+        requestAnimationFrame(drawParticles);
+    }
+    drawParticles();
+
+    // ===== PROGRESS BAR =====
+    window.addEventListener('scroll', function() {
+        var h = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        document.getElementById('progress-bar').style.width = (document.documentElement.scrollTop / h * 100) + '%';
+    });
+
+    // ===== STICKY NAV =====
+    window.addEventListener('scroll', function() {
+        document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ===== ACTIVE NAV =====
+    window.addEventListener('scroll', function() {
+        document.querySelectorAll('section[id]').forEach(function(sec) {
+            var top = sec.offsetTop - 100;
+            var link = document.querySelector('.nav-links a[href="#' + sec.id + '"]');
+            if (link) link.classList.toggle('active', window.scrollY >= top && window.scrollY < top + sec.offsetHeight);
+        });
+    });
+
+    // ===== HAMBURGER =====
+    function toggleMenu() {
+        document.querySelector('.nav-links').classList.toggle('open');
+    }
+
+    // ===== PAGE REVEAL =====
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) { if (e.isIntersecting) e.target.classList.add('active'); });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.page-reveal').forEach(function(el) { observer.observe(el); });
+
+    // ===== COUNTERS =====
+    var counted = false;
+    var cvObs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+            if (e.isIntersecting && !counted) {
+                counted = true;
+                document.querySelectorAll('.stat-num').forEach(function(el) {
+                    var target = parseInt(el.getAttribute('data-target'));
+                    var count = 0;
+                    var step = target / 60;
+                    var timer = setInterval(function() {
+                        count += step;
+                        if (count >= target) { el.textContent = target + '+'; clearInterval(timer); }
+                        else { el.textContent = Math.floor(count); }
+                    }, 25);
+                });
+            }
+        });
+    }, { threshold: 0.3 });
+    var cvSec = document.getElementById('cv');
+    if (cvSec) cvObs.observe(cvSec);
+
+    // ===== SCROLL BUTTONS =====
+    var atBottom = false;
+    window.addEventListener('scroll', function() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        document.getElementById('scrollTopBtn').classList.toggle('visible', window.scrollY > 300);
+        atBottom = window.scrollY > maxScroll - 50;
+        document.getElementById('scrollBottomBtn').innerHTML = atBottom ? '↑' : '↓';
+    });
+
+    function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    function scrollToBottom() {
+        if (atBottom) window.scrollTo({ top: 0, behavior: 'smooth' });
+        else window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+    }
+
+    // ===== DARK MODE =====
+    function toggleDarkMode() {
+        document.body.classList.toggle('dark-mode');
+        document.getElementById('darkToggle').textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+        localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
+    }
+    if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark-mode');
+        document.getElementById('darkToggle').textContent = '☀️';
+    }
+
+    // ===== COPY EMAIL =====
+    function copyEmail() {
+        navigator.clipboard.writeText('mra@austin.utexas.edu');
+        var btn = document.querySelector('.copy-btn');
+        btn.textContent = '✓ Copied!';
+        setTimeout(function() { btn.textContent = 'Copy'; }, 2000);
+    }
+
+    // ===== PUB HOVER =====
+    document.querySelectorAll('.pub-item').forEach(function(item) {
+        item.addEventListener('mouseenter', function() {
+            var img = this.querySelector('.pub-image img');
+            if (img) img.style.transform = 'scale(1.04)';
+        });
+        item.addEventListener('mouseleave', function() {
+            var img = this.querySelector('.pub-image img');
+            if (img) img.style.transform = 'scale(1)';
+        });
+    });
+    </script>
+
+</body>
+</html>
